@@ -1,6 +1,7 @@
 <div align="center">
-  <img src="assets/hero.png" alt="Iago Durán Romera — Automatización industrial, CAD eléctrico y software aplicado a ingeniería" width="100%">
+  <img src="assets/hero-animated.gif" alt="Iago Durán Romera — Automatización industrial, CAD eléctrico y software aplicado a ingeniería" width="100%">
 </div>
+<p align="center"><sub><a href="assets/hero.png">Versión estática / Static preview</a></sub></p>
 
 <p align="center">
   <b>Automatización industrial · Oficina técnica eléctrica · IA aplicada a ingeniería</b><br>
@@ -15,11 +16,9 @@
 
 ## Sobre mi trabajo / About my work
 
-Desarrollo herramientas y flujos reutilizables para resolver problemas reales de automatización y oficina técnica: documentar esquemas, trabajar con PLC y CAD, automatizar tareas repetitivas y verificar los resultados antes de aplicar cambios.
+Combino automatización industrial, oficina técnica eléctrica y desarrollo de software para crear herramientas que reducen tareas repetitivas y hacen verificables las revisiones de ingeniería. Trabajo con PLC, TIA Portal, CAD/DXF, Python y agentes de IA locales.
 
-Me interesa especialmente combinar la base eléctrica e industrial con Python, APIs de ingeniería y agentes de IA locales. En mis proyectos públicos encontrarás código, documentación, pruebas y ejemplos reproducibles, con límites de validación explícitos.
-
-I build tools and workflows at the intersection of industrial automation, electrical CAD and AI-assisted software, with an emphasis on reproducibility and human review.
+I build reproducible engineering workflows: **inspect → plan → execute on a copy → verify → human review**.
 
 ## Proyectos destacados / Featured work
 
@@ -46,6 +45,13 @@ I build tools and workflows at the intersection of industrial automation, electr
   <br><sub>AutoCAD Agentico · ejemplo reproducible con geometría sintética y comprobación CAD.</sub>
 </div>
 
+## Evidencias de trabajo / Proof of work
+
+- **AutoCAD Agentico:** 504 tests locales y seis matrices CI Windows/Linux verificadas en la v0.2.0. [Release y resultados](https://github.com/iagorobo24-hub/AutoCAD-Agentico-public/releases/tag/v0.2.0). El esquema ficticio se reabrió en AutoCAD 2021: 12 bloques, 0 errores AUDIT.
+- **Awesome TIA Portal:** biblioteca de recursos con estados documentado, importado y verificado, además de portal público y controles CI. [Explorar recursos](https://iagorobo24-hub.github.io/awesome-tia-portal/).
+- **PFC Tools:** suite académica de siete módulos y arquitectura documentada. [Aplicación y documentación](https://github.com/iagorobo24-hub/proyecto-pfc-iago-duran).
+- **GuiaIA:** laboratorio de herramientas y agentes MCP; documentación y pruebas de simulación y límites de validación. [Revisar el proyecto](https://github.com/iagorobo24-hub/GuiaIA).
+
 ## Tecnologías y enfoque
 
 | Automatización y CAD | Software y verificación |
@@ -59,4 +65,3 @@ Los proyectos destacados irán ampliándose tras comprobar su documentación, re
 Los repositorios que son forks se mantienen como contribuciones o referencias a sus proyectos originales. Las herramientas de ingeniería no sustituyen la revisión cualificada ni la validación en planta.
 
 <p align="center"><b>Diseñar · automatizar · comprobar · reutilizar</b></p>
-
