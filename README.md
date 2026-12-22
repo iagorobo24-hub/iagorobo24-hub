@@ -26,7 +26,7 @@ I build tools and workflows at the intersection of industrial automation, electr
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/iagorobo24-hub/AutoCAD-Agentico-public"><img src="assets/card-autocad.png" alt="AutoCAD Agentico: DXF, CLI, MCP, Python; plantillas y cuadros por JSON, v0.2 con CI verificada"></a></td>
-<td width="50%"><a href="https://github.com/iagorobo24-hub/T-IA-Portal"><img src="assets/card-tia.png" alt="T-IA-Portal: TIA Portal, Openness y MCP; prototipo con límites documentados"></a></td>
+<td width="50%"><a href="https://github.com/iagorobo24-hub/GuiaIA"><img src="assets/card-guiaia.png" alt="GuiaIA: laboratorio local de agentes, herramientas MCP y estado verificable en Minecraft"></a></td>
 </tr>
 <tr>
 <td width="50%"><a href="https://github.com/iagorobo24-hub/awesome-tia-portal"><img src="assets/card-awesome.png" alt="Awesome TIA Portal: UDT, FB/FC, HMI y PLCSIM; portal navegable y recursos verificables"></a></td>
@@ -35,7 +35,7 @@ I build tools and workflows at the intersection of industrial automation, electr
 </table>
 
 - [AutoCAD Agentico · release v0.2.0](https://github.com/iagorobo24-hub/AutoCAD-Agentico-public/releases/tag/v0.2.0)
-- [T-IA-Portal · documentación de integración](https://github.com/iagorobo24-hub/T-IA-Portal)
+- [GuiaIA · laboratorio de agentes](https://github.com/iagorobo24-hub/GuiaIA)
 - [Awesome TIA Portal · biblioteca navegable](https://iagorobo24-hub.github.io/awesome-tia-portal/)
 - [PFC Tools · aplicación](https://proyecto-pfc-iago-duran.vercel.app)
 
@@ -52,10 +52,9 @@ I build tools and workflows at the intersection of industrial automation, electr
 | --- | --- |
 | PLC, Siemens TIA Portal, Openness, documentación eléctrica, AutoCAD / DXF | Python, JavaScript, PowerShell, APIs, MCP, GitHub Actions, CI, pruebas automatizadas |
 
-## Otros proyectos y experimentos
+## Más proyectos
 
-- [**GuiaIA**](https://github.com/iagorobo24-hub/GuiaIA): laboratorio de agentes con herramientas MCP y estado verificable en Minecraft.
-- [**Devlog Weekly**](https://github.com/iagorobo24-hub/devlog-weekly): automatización del seguimiento técnico y preparación de un portfolio.
+Los proyectos destacados irán ampliándose tras comprobar su documentación, reproducibilidad y alcance público.
 
 Los repositorios que son forks se mantienen como contribuciones o referencias a sus proyectos originales. Las herramientas de ingeniería no sustituyen la revisión cualificada ni la validación en planta.
 
