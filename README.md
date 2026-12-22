@@ -25,12 +25,12 @@ I build tools and workflows at the intersection of industrial automation, electr
 
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/iagorobo24-hub/AutoCAD-Agentico-public"><img src="assets/card-autocad.png" alt="AutoCAD Agentico: DXF, CLI, MCP, Python; plantillas y cuadros por JSON, v0.2 con CI verificada"></a></td>
-<td width="50%"><a href="https://github.com/iagorobo24-hub/GuiaIA"><img src="assets/card-guiaia.png" alt="GuiaIA: laboratorio local de agentes, herramientas MCP y estado verificable en Minecraft"></a></td>
+<td width="50%"><a href="https://github.com/iagorobo24-hub/AutoCAD-Agentico-public"><img src="assets/card-autocad.png" alt="AutoCAD Agentico — DXF · CLI · MCP · Python; Plantillas de esquema y cuadros por JSON. v0.2 · 504 tests locales · CI verificada"></a></td>
+<td width="50%"><a href="https://github.com/iagorobo24-hub/awesome-tia-portal"><img src="assets/card-awesome.png" alt="Awesome TIA Portal — UDT · FB/FC · HMI · PLCSIM; Recursos curados con niveles de evidencia. Portal navegable y recursos verificables"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://github.com/iagorobo24-hub/awesome-tia-portal"><img src="assets/card-awesome.png" alt="Awesome TIA Portal: UDT, FB/FC, HMI y PLCSIM; portal navegable y recursos verificables"></a></td>
-<td width="50%"><a href="https://github.com/iagorobo24-hub/proyecto-pfc-iago-duran"><img src="assets/card-pfc.png" alt="Proyecto PFC Tools: siete herramientas eléctricas y logísticas en una aplicación académica"></a></td>
+<td width="50%"><a href="https://github.com/iagorobo24-hub/proyecto-pfc-iago-duran"><img src="assets/card-pfc.png" alt="Proyecto PFC Tools — JavaScript · Web · Ingeniería; Siete herramientas eléctricas y logísticas. Aplicación académica online"></a></td>
+<td width="50%"><a href="https://github.com/iagorobo24-hub/GuiaIA"><img src="assets/card-guiaia.png" alt="GuiaIA — MCP · JavaScript · Python; Laboratorio de estado verificable y agentes. Prototipo con código, pruebas y documentación."></a></td>
 </tr>
 </table>
 
